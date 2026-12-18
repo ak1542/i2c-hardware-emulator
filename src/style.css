@@ -41,3 +41,18 @@ input,select,button{background:#f8faf9;color:#2c414c;border-color:#d4dfdc}
 footer{color:#809197}
 button:hover{border-color:#83aaa2}
 @media(prefers-reduced-motion:no-preference){button,.panel{transition:background-color .15s ease,border-color .15s ease}}
+
+/* Fault injection lab */
+.faultLab{margin-top:12px}.faultGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.faultCard{border:1px solid #dce6e3;border-radius:8px;padding:11px;background:#f8faf9;min-width:0}
+.faultCard.faultSelected{border-color:#79aaa0;background:#edf6f3}
+.faultCardTop{display:flex;justify-content:space-between;gap:6px;align-items:center}
+.faultCardTop b{font-size:11px;color:#344f58}.faultCardTop span,.faultCard>small,.faultFooter small{font:8px 'DM Mono';color:#788d91}
+.faultCard>small{display:block;margin-top:5px;color:#397d76}
+.faultCard>p,.faultAction p{font-size:10px;line-height:1.55;color:#637980;min-height:46px}
+.faultCard button,.faultFooter button{font-size:9px;padding:7px 9px}
+.faultAction{border-top:1px solid #d8e5e0;margin-top:9px;padding-top:7px}
+.faultAction b{font-size:9px;color:#34766d}.faultAction p{min-height:0;margin:5px 0 0}
+.faultFooter{display:flex;align-items:center;gap:8px;flex-wrap:wrap;border-top:1px solid #e1e9e6;margin-top:12px;padding-top:11px}
+.faultFooter>div{display:grid;gap:4px;flex:1;min-width:100px}.faultFooter>div b{font:11px 'DM Mono';color:#3b7770}
+@media(max-width:760px){.faultGrid{grid-template-columns:1fr}}
